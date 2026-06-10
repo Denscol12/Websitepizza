@@ -108,3 +108,14 @@ img.centre {
     margin-left: auto;
     margin-right: auto;
 }
+
+.navlist{
+    display: flex;
+    background-color: #161616;
+}
+
+.header{
+    display: flex;
+    margin-right: 10px;
+    font-size: 35px;
+}
